@@ -1,0 +1,188 @@
+/* ─── Semester Page ────────────────────────────────────────────────────────── */
+
+.page {
+  padding: var(--space-lg) 0 var(--space-3xl);
+}
+
+.header {
+  margin-bottom: var(--space-2xl);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-xs);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--space-xl);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-translucent-card);
+  backdrop-filter: blur(12px);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  text-decoration: none;
+  color: inherit;
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 4px 20px rgba(27, 35, 64, 0.03);
+  opacity: 1;
+  transition: opacity var(--transition-base);
+  z-index: -1;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: transparent;
+  transition: background var(--transition-base);
+}
+
+.card:hover {
+  border-color: rgba(46, 67, 116, 0.15);
+  transform: translateY(-4px);
+  background: var(--bg-translucent-hover);
+}
+
+.card:hover::after {
+  opacity: 0;
+  box-shadow: 0 12px 32px rgba(27, 35, 64, 0.08);
+}
+
+.card:hover::before {
+  background: var(--accent-highlight);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  margin-bottom: var(--space-sm);
+}
+
+.cardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.iconKalkulus { background: var(--bg-icon-kalkulus); color: var(--text-icon-kalkulus); }
+.iconAlgoritma { background: var(--bg-icon-algoritma); color: var(--text-icon-algoritma); }
+.iconFisika { background: var(--bg-icon-fisika); color: var(--text-icon-fisika); }
+.iconStatistik { background: var(--bg-icon-statistik); color: var(--text-icon-statistik); }
+.iconDefault { background: var(--bg-icon-default); color: var(--text-icon-default); }
+
+.cardInfo {
+  flex: 1;
+  min-width: 0;
+  padding-top: 2px;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  line-height: 1.2;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.cardMetaItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.badgeArea {
+  margin: var(--space-sm) 0;
+}
+
+.cardProgress {
+  margin-top: auto;
+  padding-top: var(--space-md);
+}
+
+.emptyState {
+  text-align: center;
+  padding: var(--space-3xl) var(--space-lg);
+  color: var(--text-muted);
+  background: var(--bg-translucent-empty);
+  border: 0.5px dashed var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.emptyIcon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--space-md);
+  opacity: 0.3;
+}
+
+.emptyTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+  font-weight: 500;
+}
+
+.emptyText {
+  font-size: 1rem;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .title {
+    font-size: 1.6rem;
+  }
+}

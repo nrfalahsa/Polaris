@@ -1,0 +1,184 @@
+.loginContainer {
+  min-height: calc(100dvh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-xl);
+  background: transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.floatingBackground {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.floatItem {
+  position: absolute;
+  color: var(--border-hover);
+  /* Use solid color instead of opacity so grid doesn't show through the stroke */
+}
+
+[data-theme="dark"] .floatItem {
+  color: var(--surface-hover);
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+.loginTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+  font-family: var(--font-display);
+  line-height: 1.15;
+}
+
+.loginDescription {
+  color: var(--text-muted);
+  margin-bottom: var(--space-xl);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.loginActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.loginButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  width: 100%;
+  padding: 12px var(--space-lg);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: none;
+  white-space: nowrap;
+  min-height: 44px;
+}
+
+.loginButton:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.googleButton {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.googleButton:hover:not(:disabled) {
+  background-color: var(--surface-hover);
+}
+
+.githubButton {
+  background-color: #24292F;
+  border: 1px solid #24292F;
+  color: #ffffff;
+}
+
+.githubButton:hover:not(:disabled) {
+  background-color: #1b1f23;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+  flex: 0 0 20px;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--text-muted);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@media (max-width: 520px) {
+  .loginContainer {
+    padding: var(--space-md);
+    align-items: center;
+  }
+
+  .floatingBackground {
+    opacity: 0.55;
+  }
+
+  .floatItem svg {
+    width: 34px;
+    height: 34px;
+  }
+
+  .loginCard {
+    max-width: 360px;
+    padding: var(--space-xl) var(--space-lg);
+    border-radius: var(--radius-md);
+  }
+
+  .loginTitle {
+    font-size: 1.55rem;
+    max-width: 230px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .loginDescription {
+    font-size: 0.9rem;
+    margin-bottom: var(--space-lg);
+  }
+
+  .loginActions {
+    gap: var(--space-sm);
+  }
+
+  .loginButton {
+    padding: 10px 14px;
+    font-size: 0.92rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .loginCard {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .loginButton {
+    font-size: 0.86rem;
+    padding: 10px 12px;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

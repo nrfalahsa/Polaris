@@ -1,0 +1,600 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "edit": "Edit",
+    "saving": "Saving...",
+    "loading": "Loading...",
+    "deleting": "Deleting...",
+    "openNewTab": "Open in New Tab",
+    "fullscreen": "Fullscreen",
+    "interactiveSandbox": "Interactive Sandbox",
+    "errorTitle": "An Error Occurred",
+    "errorSubtitle": "Sorry, the system encountered an issue while processing your request.",
+    "tryAgain": "Try Again",
+    "backToHome": "Back to Home"
+  },
+  "pomodoro": {
+    "focus": "Focus",
+    "work": "Focus",
+    "shortBreak": "Short Break",
+    "short": "Short",
+    "longBreak": "Long Break",
+    "long": "Long",
+    "reset": "Reset",
+    "play": "Play/Pause",
+    "pause": "Pause",
+    "close": "Close",
+    "timeIsUp": "Time's up!",
+    "sessionFinished": "{mode} session has finished."
+  },
+  "nav": {
+    "search": "Search materials...",
+    "schedule": "Schedule",
+    "tasks": "Tasks",
+    "aiGuide": "AI Guide",
+    "createMaterial": "Create Material",
+    "features": "Features",
+    "faq": "FAQ",
+    "about": "About Us",
+    "github": "GitHub",
+    "login": "Login",
+    "settings": "Settings",
+    "logout": "Logout",
+    "language": "Language",
+    "cancel": "Cancel",
+    "logoutTitle": "Logout from Polaris",
+    "logoutDesc": "Are you sure you want to log out of your account?",
+    "logoutConfirm": "Yes, Logout"
+  },
+  "dashboard": {
+    "greeting": "Hello, {name}!",
+    "title1": "Welcome to",
+    "title2": "Polaris Dashboard",
+    "subtitle": "The navigation hub to organize all your course materials summaries.",
+    "stats": {
+      "semester": "Semester",
+      "courses": "Courses",
+      "materials": "Total Materials"
+    },
+    "recentTitle": "Continue Reading",
+    "continue": "Continue →",
+    "semesterSection": "Select Semester",
+    "matkulCount": "{count} courses",
+    "materiCount": "{count} materials",
+    "emptyState": {
+      "title": "No materials yet",
+      "desc": "You do not have any materials yet. Please create your first material to get started.",
+      "button": "Create First Material"
+    },
+    "welcomeModal": {
+      "title": "Welcome to Polaris! 🚀",
+      "desc": "This is your learning navigation hub. Start by creating your first material summary or organizing your weekly class schedule.",
+      "featureSchedule": "Organize your class schedule per day",
+      "featureTasks": "Track tasks and deadlines",
+      "button": "Start Exploring"
+    }
+  },
+  "semester": {
+    "subtitle": "Semester Courses",
+    "emptyState": {
+      "title": "No materials",
+      "desc": "No materials found for this semester."
+    }
+  },
+  "matkul": {
+    "materiCount": "{count} materials",
+    "filterAll": "All",
+    "emptyState": {
+      "title": "No materials",
+      "descWithTag": "No materials with tag \"{tag}\"",
+      "desc": "No materials in this course yet"
+    }
+  },
+  "renderer": {
+    "readingSettings": "Reading Settings",
+    "textSize": "Text Size:",
+    "marginNotes": "Margin Notes:",
+    "forceDarkMode": "Force Dark Mode (Sandbox)",
+    "show": "Show",
+    "hide": "Hide",
+    "notesCountDesc": "{count} notes on this paragraph",
+    "addNote": "Add Note",
+    "notesCount": "{count} Notes",
+    "writeNotePlaceholder": "Write a note...",
+    "paragraphNotesTitle": "Paragraph Notes",
+    "closeNotesLabel": "Close notes",
+    "openNotes": "Open Notes",
+    "materialNotesTitle": "Material Notes",
+    "noNotesDesc1": "No notes yet.",
+    "noNotesDesc2": "Hover over a paragraph to add a note.",
+    "openToc": "Open Table of Contents",
+    "tocTitle": "Table of Contents",
+    "deleteConfirmTitle": "Delete Note?",
+    "deleteConfirmDesc": "This note will be permanently deleted and cannot be recovered.",
+    "noteSaveError": "Failed to save the note. Please try again.",
+    "noteUpdateError": "Failed to update the note. Please try again.",
+    "noteDeleteError": "Failed to delete the note. Please try again.",
+    "readingPrefs": "Reading Preferences",
+    "fontSize": "Text Size:",
+    "noteCount": "{count} Notes",
+    "writeNote": "Write note...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "deleteTitle": "Delete Note?",
+    "deleteDesc": "This note will be permanently deleted and cannot be recovered.",
+    "toc": "Table of Contents",
+    "sidebarNotes": "Material Notes",
+    "noNotes": "No notes yet.",
+    "noteHint": "Hover over a paragraph to add a note.",
+    "noteModeOn": "Note Mode: ON",
+    "noteModeOff": "Note Mode: OFF"
+  },
+  "schedule": {
+    "title": "Class Schedule",
+    "subtitle": "Manage your weekly course schedule",
+    "viewDaily": "Daily Tab",
+    "viewAll": "Show All",
+    "addSchedule": "Add New Schedule",
+    "addNew": "Add New Schedule",
+    "tabDaily": "Daily Tab",
+    "tabAll": "Show All",
+    "emptyState": {
+      "title": "No Schedule",
+      "desc": "No courses scheduled on {day}."
+    },
+    "emptyTitle": "No Schedule",
+    "emptyDesc": "There are no courses scheduled on {day}.",
+    "duration": {
+      "hourAndMinute": "{h} hr {m} min",
+      "hour": "{h} hr",
+      "minute": "{m} min",
+      "hours": "{hours}h",
+      "minutes": "{minutes}m",
+      "hoursMinutes": "{hours}h {minutes}m"
+    },
+    "until": "until {endTime}",
+    "actions": {
+      "customize": "Color & Icon",
+      "customizeTitle": "Customize Course",
+      "edit": "Edit schedule",
+      "delete": "Delete schedule"
+    },
+    "modal": {
+      "addTitle": "Add New Schedule",
+      "editTitle": "Edit Schedule",
+      "subject": "Course *",
+      "lecturer": "Lecturer (Optional)",
+      "room": "Room (Optional)",
+      "day": "Day *",
+      "startTime": "Start Time *",
+      "endTime": "End Time *",
+      "saving": "Saving...",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "form": {
+      "course": "Course *",
+      "lecturer": "Lecturer (Optional)",
+      "room": "Room (Optional)",
+      "day": "Day *",
+      "startTime": "Start Time *",
+      "endTime": "End Time *"
+    },
+    "deleteDialog": {
+      "title": "Delete Schedule",
+      "desc": "The schedule \"{subject}\" will be permanently removed from your list.",
+      "confirmLabel": "Delete Schedule"
+    },
+    "deleteTitle": "Delete Schedule",
+    "deleteDesc": "Schedule \"{course}\" will be permanently deleted.",
+    "deleteConfirm": "Delete Schedule",
+    "errorSave": "An error occurred while saving schedule.",
+    "errorDelete": "An error occurred while deleting schedule.",
+    "days": {
+      "Senin": "Monday",
+      "Selasa": "Tuesday",
+      "Rabu": "Wednesday",
+      "Kamis": "Thursday",
+      "Jumat": "Friday",
+      "Sabtu": "Saturday",
+      "Minggu": "Sunday",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday"
+    }
+  },
+  "tasks": {
+    "title": "To-Do List",
+    "subtitle": "Manage your college tasks and set study priorities",
+    "sortBy": "Sort by:",
+    "sortNewest": "Recently Added",
+    "sortDeadline": "Closest Deadline",
+    "sortPriority": "Highest Priority",
+    "addTaskBtn": "Add New Task",
+    "addNew": "Add New Task",
+    "emptyState": {
+      "title": "No tasks yet",
+      "desc": "Add your new task using the form above."
+    },
+    "countdown": {
+      "done": "Done",
+      "overdue": "Overdue by {days} days",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "daysLeft": "{days} days left"
+    },
+    "priority": {
+      "High": "High",
+      "Medium": "Medium",
+      "Low": "Low",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low",
+      "highLabel": "High",
+      "mediumLabel": "Medium",
+      "lowLabel": "Low"
+    },
+    "sort": {
+      "label": "Sort by:",
+      "newest": "Newest Added",
+      "deadline": "Closest Deadline",
+      "priority": "Highest Priority"
+    },
+    "modal": {
+      "addTitle": "Add New Task",
+      "editTitle": "Edit Task",
+      "taskTitle": "Task Title *",
+      "titlePlaceholder": "Example: Algorithm Analysis Paper",
+      "deadline": "Deadline *",
+      "priority": "Priority",
+      "subject": "Course (Optional)",
+      "subjectPlaceholder": "Type or select course...",
+      "cancel": "Cancel",
+      "saving": "Saving...",
+      "addBtn": "Add Task",
+      "saveBtn": "Save Changes"
+    },
+    "form": {
+      "title": "Task Title *",
+      "deadline": "Deadline *",
+      "priority": "Priority",
+      "course": "Course (Optional)",
+      "titlePlaceholder": "e.g. Algorithm Analysis Paper",
+      "coursePlaceholder": "Type or select course..."
+    },
+    "actions": {
+      "markDone": "Mark {title} as done",
+      "edit": "Edit task",
+      "delete": "Delete task"
+    },
+    "deleteDialog": {
+      "title": "Delete Task",
+      "desc": "Task \"{title}\" will be permanently deleted from your task list.",
+      "confirm": "Delete Task"
+    },
+    "deleteTitle": "Delete Task",
+    "deleteDesc": "Task \"{title}\" will be permanently deleted.",
+    "deleteConfirm": "Delete Task",
+    "errors": {
+      "save": "Failed to save task",
+      "delete": "Failed to delete task"
+    }
+  },
+  "settings": {
+    "title": "Account Settings",
+    "subtitle": "Manage your account information and preferences",
+    "profile": {
+      "title": "Profile",
+      "emailLabel": "Email",
+      "email": "Email",
+      "emailTitle": "Email cannot be changed",
+      "emailDisabled": "Email cannot be changed",
+      "nameLabel": "Display Name",
+      "name": "Display Name",
+      "namePlaceholder": "Enter your name",
+      "saving": "Saving...",
+      "saveBtn": "Save Changes",
+      "success": "Name successfully updated!",
+      "nameSuccess": "Name updated successfully!",
+      "error": "Failed to update name. Please try again.",
+      "nameError": "Failed to update name. Please try again."
+    },
+    "language": {
+      "title": "Language / Bahasa",
+      "label": "Select Language",
+      "en": "EN — English",
+      "id": "ID — Bahasa Indonesia",
+      "desc": "Select the language to be used in the application."
+    },
+    "dangerZone": {
+      "title": "Danger Zone",
+      "desc": "Actions in this area can result in permanent data loss. Please be careful.",
+      "deleteTitle": "Delete Account",
+      "deleteDesc": "Permanently delete your account and all associated data.",
+      "deleteBtn": "Delete Account"
+    },
+    "logout": {
+      "title": "Sign Out",
+      "desc": "End your current session.",
+      "btn": "Sign out of Polaris",
+      "button": "Logout from Polaris"
+    },
+    "modal": {
+      "title": "Deletion Confirmation",
+      "desc1": "Are you sure you want to permanently delete this account?",
+      "desc2": "All your data (materials, notes, schedule, and tasks) will be deleted and cannot be recovered.",
+      "label": "Type {email} to confirm:",
+      "cancel": "Cancel",
+      "deleting": "Deleting...",
+      "confirmBtn": "Yes, Delete Permanently",
+      "error": "Failed to delete account. Please try again."
+    },
+    "deleteAccount": {
+      "title": "Delete Account",
+      "desc": "Permanently delete your account and all associated data.",
+      "button": "Delete Account",
+      "modalTitle": "Confirm Deletion",
+      "modalDesc1": "Are you sure you want to permanently delete this account?",
+      "modalDesc2": "All your data (materials, notes, schedules, and tasks) will be deleted and cannot be recovered.",
+      "confirmLabel": "Type {email} to confirm:",
+      "confirmButton": "Yes, Delete Permanently",
+      "error": "Failed to delete account. Please try again."
+    }
+  },
+  "landing": {
+    "hero": {
+      "badge": "Digital College Notes",
+      "title": "Learn More Structured with <br />",
+      "desc": "Navigation center to organize all material summaries from various semesters so they are easy to find and review. Equipped with task management and class schedule.",
+      "startBtn": "Get Started",
+      "featuresBtn": "Explore Features"
+    },
+    "features": {
+      "eyebrow": "Core Features",
+      "title": "Three steps, one goal.",
+      "desc": "From writing the first note to finding it again right before the exam starts.",
+      "groups": {
+        "g1": {
+          "label": "Write & Summarize",
+          "desc": "The first step: turning material into notes that are actually pleasant to revisit."
+        },
+        "g2": {
+          "label": "Set the Rhythm",
+          "desc": "Keeping the pace steady — from task deadlines to your own study hours."
+        },
+        "g3": {
+          "label": "Find It Again",
+          "desc": "Instant access: everything you've written, easy to find again."
+        }
+      },
+      "items": {
+        "f1": {
+          "title": "Centralized Summaries",
+          "desc": "Store all lecture materials neatly by semester and course."
+        },
+        "f2": {
+          "title": "Markdown, HTML, Sandbox & LaTeX",
+          "desc": "Write materials in Markdown or HTML. Interactive Sandbox feature is available for JavaScript execution along with full support for mathematical formulas using LaTeX."
+        },
+        "f3": {
+          "title": "Task Management",
+          "desc": "Track every college task based on priority and deadline so nothing is missed."
+        },
+        "f4": {
+          "title": "Interactive Schedule",
+          "desc": "Manage your daily class schedule with an interactive table interface and customizable colors."
+        },
+        "f5": {
+          "title": "Instant Search ⌘K",
+          "desc": "Quickly find materials, schedules, or tasks from anywhere in the app."
+        },
+        "f6": {
+          "title": "Pomodoro Timer",
+          "desc": "Improve your study focus with an integrated Pomodoro timer in the navigation."
+        },
+        "f7": {
+          "title": "Margin Notes",
+          "desc": "Add personal notes to every paragraph of material and adjust text size while reading."
+        },
+        "f8": {
+          "title": "Progress Tracking",
+          "desc": "Monitor how far you've studied with visual progress indicators for every course."
+        },
+        "f9": {
+          "title": "Cloud Sync",
+          "desc": "Your data is safely stored in the database. Log in from any device with automatic synchronization."
+        },
+        "f10": {
+          "title": "Dark Mode",
+          "desc": "Comfortable studying at night with an instant switch to an elegant dark theme."
+        }
+      }
+    },
+    "footer": {
+      "desc": "Modern Learning Hub for students.",
+      "about": "About Us",
+      "copyright": "© {year} Polaris. All rights reserved."
+    }
+  },
+  "materi": {
+    "titleFallback": "Material",
+    "navAria": "Material Navigation",
+    "prevLabel": "Previous Material",
+    "nextLabel": "Next Material",
+    "prevMateri": "Previous",
+    "nextMateri": "Next",
+    "studied": "Studied",
+    "markStudied": "Mark as studied"
+  },
+  "search": {
+    "ariaLabel": "Search materials",
+    "placeholder": "Search materials, tags, courses...",
+    "close": "Close search",
+    "empty": "No results found",
+    "emptyHint": "Try a shorter keyword or a course name.",
+    "recent": "Recent and frequently opened materials",
+    "resultCount": "{count} quick results",
+    "viewAll": "View all results",
+    "title": "Search Materials",
+    "placeholderFull": "Search material titles, tags, or course names...",
+    "resultsFound": "{count} results found",
+    "forQuery": " for \"{query}\"",
+    "searchPrompt": "Type keywords to search across {count} materials",
+    "noResultsTitle": "No results",
+    "noResultsHint": "Try using different or broader keywords"
+  },
+  "actions": {
+    "edit": "Edit",
+    "delete": "Delete",
+    "customizeTitle": "Customize",
+    "chooseColor": "Choose Color",
+    "chooseIcon": "Choose Icon",
+    "editCourseTitle": "Edit Course",
+    "editCourseLabel": "Edit Course",
+    "editCourseDesc": "Enter new course name:",
+    "editCoursePlaceholder": "e.g. Basic Calculus",
+    "editCourseSave": "Save Changes",
+    "errorEditCourse": "Failed to change course name. Please try again.",
+    "deleteCourseTitle": "Delete Course?",
+    "deleteCourseDesc": "Course \"<b>{name}</b>\" and all its {count} materials will be permanently deleted.",
+    "deleteMateriTitle": "Delete Material?",
+    "deleteMateriDesc": "Material \"<b>{name}</b>\" will be permanently deleted and cannot be recovered.",
+    "confirmPlaceholder": "Type {name} to delete",
+    "errorDeleteCourse": "Failed to delete course",
+    "errorDeleteMateri": "Failed to delete material",
+    "successDelete": "Successfully deleted"
+  },
+  "about": {
+    "title": "About Polaris",
+    "subtitle": "A modern Learning Hub to summarize materials and manage course schedules.",
+    "sections": {
+      "docsTitle": "Project Documentation",
+      "docsText": "Polaris originated from the need for a clean, modern, and centralized learning platform. This application is built using Next.js, React, and an SQLite database system. The goal is to make it easier for students to save lecture summaries and monitor daily tasks and schedules.",
+      "bugTitle": "Report Bugs / Issues",
+      "bugText": "Found a bug, error page, or have a new feature suggestion? You can directly open it in the Issues section of our GitHub repository. All your feedback is very meaningful for the future development of Polaris!",
+      "changelogTitle": "Changelog"
+    },
+    "buttons": {
+      "github": "View on GitHub",
+      "issue": "Report an Issue"
+    },
+    "changelog": {
+      "v1_0_0": {
+        "version": "v1.0.0",
+        "date": "July 2026",
+        "items": [
+          "Initial release of Polaris.",
+          "Material editor with visual (Tiptap), raw HTML (Monaco), and preview modes.",
+          "Task management with priorities and class schedule system.",
+          "Global search, progress tracking, inline notes, and dark mode."
+        ]
+      }
+    }
+  },
+  "docs": {
+    "title": "AI Assistant Guide",
+    "subtitle": "AI guidelines and style guide for generating material summaries in Polaris to conform to the specified formatting standards.",
+    "instruction": "Copy the entire prompt text below and provide it to the AI (ChatGPT, Claude, Gemini, etc.) before asking it to summarize material. This ensures the AI understands the context of the Markdown structure and LaTeX formats used by Polaris.",
+    "copyPrompt": "Copy Prompt",
+    "copied": "Copied!",
+    "notFound": "ai-style-guide.md file not found."
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Common questions.",
+    "items": [
+      {
+        "question": "Is Polaris completely free to use?",
+        "answer": "Yes, Polaris is an open-source project and you can use it for free. You are free to organize materials, schedules, and tasks without feature limitations."
+      },
+      {
+        "question": "Are my notes and schedule data secure?",
+        "answer": "Very secure. Polaris uses a multi-tenant architecture, meaning your data is strictly isolated and can only be accessed through your own account (via Google or GitHub)."
+      },
+      {
+        "question": "Can I use Polaris on mobile devices?",
+        "answer": "Of course! Polaris is built using Next.js and responsive design, so it remains comfortable to access via smartphone or tablet."
+      },
+      {
+        "question": "How does the Cloud Sync feature work?",
+        "answer": "All your learning progress, materials, and tasks are instantly saved to the database (SQLite via Turso). You can switch from laptop to phone and continue reading without losing progress."
+      },
+      {
+        "question": "Can I add Math formulas (LaTeX)?",
+        "answer": "Yes. Polaris material editor supports standard Markdown syntax as well as math formulas using KaTeX/LaTeX format, perfect for engineering and science students."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "subtitle": "Sorry, the page you are looking for does not exist. The semester or course might not be available yet.",
+    "backHome": "Back to Dashboard"
+  },
+  "login": {
+    "title": "Welcome to Polaris",
+    "desc": "Sign in with your account to access the <em>dashboard</em>.",
+    "googleBtn": "Continue with Google",
+    "githubBtn": "Continue with GitHub"
+  },
+  "progress": {
+    "empty": "Empty",
+    "done": "Done",
+    "active": "In progress",
+    "idle": "Not started",
+    "label": "Progress",
+    "text": "{done}/{total} materials ({percentage}%)"
+  },
+  "editor": {
+    "titleAdd": "Create New Material",
+    "titleEdit": "Edit Material",
+    "uploadBtn": "Upload HTML / Markdown",
+    "loadingEditor": "Loading Editor...",
+    "loadingCodeEditor": "Loading Code Editor...",
+    "titleLabel": "Material Title",
+    "titlePlaceholder": "e.g., Limits and Derivatives",
+    "courseLabel": "Course",
+    "coursePlaceholder": "e.g., Calculus, Algorithms, etc.",
+    "courseDisabled": "Course (Cannot be changed)",
+    "semesterLabel": "Semester",
+    "semesterDisabled": "Semester (Cannot be changed)",
+    "semesterFormat": "Semester {n}",
+    "tagsLabel": "Tags (optional)",
+    "tagsPlaceholder": "e.g., Midterm, Important",
+    "contentLabel": "Content",
+    "tabVisual": "Visual Editor",
+    "tabRaw": "Raw HTML / Markdown",
+    "tabPreview": "Preview",
+    "visualWarning": "<strong>Warning:</strong> Visual Mode can break Markdown syntax, custom HTML structures, or KaTeX. Use Raw Mode if you are uploading an HTML or Markdown file.",
+    "rawMarkdownToggle": "Render as Markdown (Turn off if this is pure HTML/KaTeX code to prevent breaking)",
+    "saveErrorAdd": "Failed to save material",
+    "saveErrorEdit": "Failed to update material",
+    "saveBtn": "Save Material",
+    "saveChangesBtn": "Save Changes",
+    "saving": "Saving...",
+    "confirmUncheckTitle": "Disable Interactive App Mode?",
+    "confirmUncheckMessage": "This content is detected as an interactive HTML app. If Iframe mode is turned off, the layout may stretch and break the page styling. The system will automatically wrap the content to keep it safe. Are you sure you want to continue?",
+    "cancel": "Cancel",
+    "proceed": "Yes, Continue",
+    "fullAppToggle": "Render as Full Interactive App (Iframe)",
+    "invalidSemester": "Must be a number between 1-100"
+  },
+  "components": {
+    "customSelect": {
+      "placeholder": "Select an option...",
+      "createNew": "Press Enter to add \"{value}\"",
+      "noOptions": "No options found"
+    }
+  },
+  "error": {
+    "globalTitle": "Application Critical Error",
+    "globalDesc": "Please reload this page.",
+    "globalReload": "Reload"
+  }
+}

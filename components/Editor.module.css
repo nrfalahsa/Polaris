@@ -1,0 +1,63 @@
+.editorWrapper {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--surface-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.menuBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  background-color: var(--surface-hover);
+  border-bottom: 1px solid var(--border);
+}
+
+.menuButton {
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menuButton:hover:not(:disabled) {
+  background-color: var(--bg-tag-hover);
+  color: var(--text-primary);
+}
+
+.menuButton.isActive {
+  background-color: var(--bg-tag-hover);
+  color: var(--primary);
+}
+
+.menuButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background-color: var(--border);
+  margin: 0 4px;
+}
+
+.editorContent {
+  padding: var(--space-lg);
+  min-height: 300px;
+  outline: none;
+}
+
+.editorContent :global(.ProseMirror) {
+  outline: none;
+  min-height: 300px;
+}

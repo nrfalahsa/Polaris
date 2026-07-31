@@ -1,0 +1,600 @@
+{
+  "common": {
+    "save": "Simpan",
+    "cancel": "Batal",
+    "close": "Tutup",
+    "delete": "Hapus",
+    "edit": "Edit",
+    "saving": "Menyimpan...",
+    "loading": "Memuat...",
+    "deleting": "Menghapus...",
+    "openNewTab": "Buka di Tab Baru",
+    "fullscreen": "Layar Penuh",
+    "interactiveSandbox": "Simulasi Interaktif",
+    "errorTitle": "Terjadi Kesalahan",
+    "errorSubtitle": "Maaf, sistem mengalami kendala saat memproses permintaan Anda.",
+    "tryAgain": "Coba Lagi",
+    "backToHome": "Kembali ke Beranda"
+  },
+  "pomodoro": {
+    "focus": "Fokus",
+    "work": "Fokus",
+    "shortBreak": "Istirahat Pendek",
+    "short": "Pendek",
+    "longBreak": "Istirahat Panjang",
+    "long": "Panjang",
+    "reset": "Ulang",
+    "play": "Putar/Jeda",
+    "pause": "Jeda",
+    "close": "Tutup",
+    "timeIsUp": "Waktu habis!",
+    "sessionFinished": "Sesi {mode} telah selesai."
+  },
+  "nav": {
+    "search": "Cari materi...",
+    "schedule": "Jadwal",
+    "tasks": "Tasks",
+    "aiGuide": "Panduan AI",
+    "createMaterial": "Buat Materi",
+    "features": "Fitur",
+    "faq": "FAQ",
+    "about": "Tentang Kami",
+    "github": "GitHub",
+    "login": "Login",
+    "settings": "Pengaturan",
+    "language": "Bahasa",
+    "cancel": "Batal",
+    "logout": "Keluar",
+    "logoutTitle": "Keluar dari Polaris",
+    "logoutDesc": "Apakah Anda yakin ingin keluar dari akun Anda?",
+    "logoutConfirm": "Ya, Keluar"
+  },
+  "dashboard": {
+    "greeting": "Halo, {name}!",
+    "title1": "Selamat datang di",
+    "title2": "Dashboard Polaris",
+    "subtitle": "Pusat navigasi untuk mengorganisir seluruh rangkuman materi kuliah Anda.",
+    "stats": {
+      "semester": "Semester",
+      "courses": "Mata Kuliah",
+      "materials": "Total Materi"
+    },
+    "recentTitle": "Lanjutkan Membaca",
+    "continue": "Lanjutkan →",
+    "semesterSection": "Pilih Semester",
+    "matkulCount": "{count} mata kuliah",
+    "materiCount": "{count} materi",
+    "emptyState": {
+      "title": "Belum ada materi",
+      "desc": "Anda belum memiliki materi. Silakan buat materi baru untuk memulai.",
+      "button": "Buat Materi Pertama"
+    },
+    "welcomeModal": {
+      "title": "Selamat Datang di Polaris! 🚀",
+      "desc": "Ini adalah pusat navigasi belajar Anda. Mulailah dengan membuat catatan materi pertama Anda atau mengatur jadwal kuliah mingguan.",
+      "featureSchedule": "Atur jadwal kuliah per hari",
+      "featureTasks": "Lacak tugas dan deadline",
+      "button": "Mulai Eksplorasi"
+    }
+  },
+  "semester": {
+    "subtitle": "Materi Kuliah Semester",
+    "emptyState": {
+      "title": "Tidak ada materi",
+      "desc": "Belum ada materi untuk semester ini."
+    }
+  },
+  "matkul": {
+    "materiCount": "{count} materi",
+    "filterAll": "Semua",
+    "emptyState": {
+      "title": "Tidak ada materi",
+      "descWithTag": "Tidak ada materi dengan tag \"{tag}\"",
+      "desc": "Belum ada materi di mata kuliah ini"
+    }
+  },
+  "renderer": {
+    "readingSettings": "Pengaturan Membaca",
+    "textSize": "Ukuran Teks:",
+    "marginNotes": "Catatan Margin:",
+    "forceDarkMode": "Paksa Mode Gelap (Sandbox)",
+    "show": "Tampil",
+    "hide": "Sembunyi",
+    "notesCountDesc": "{count} catatan pada paragraf ini",
+    "addNote": "Tambah catatan",
+    "notesCount": "{count} Catatan",
+    "writeNotePlaceholder": "Tulis catatan...",
+    "paragraphNotesTitle": "Catatan Paragraf",
+    "closeNotesLabel": "Tutup catatan",
+    "openNotes": "Buka Catatan",
+    "materialNotesTitle": "Catatan Materi",
+    "noNotesDesc1": "Belum ada catatan.",
+    "noNotesDesc2": "Arahkan kursor ke paragraf materi untuk menambah catatan.",
+    "openToc": "Buka Daftar Isi",
+    "tocTitle": "Daftar Isi",
+    "deleteConfirmTitle": "Hapus Catatan?",
+    "deleteConfirmDesc": "Catatan ini akan dihapus permanen dan tidak dapat dikembalikan.",
+    "noteSaveError": "Gagal menyimpan catatan. Coba lagi.",
+    "noteUpdateError": "Gagal memperbarui catatan. Coba lagi.",
+    "noteDeleteError": "Gagal menghapus catatan. Coba lagi.",
+    "readingPrefs": "Pengaturan Membaca",
+    "fontSize": "Ukuran Teks:",
+    "noteCount": "{count} Catatan",
+    "writeNote": "Tulis catatan...",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "deleteTitle": "Hapus Catatan?",
+    "deleteDesc": "Catatan ini akan dihapus permanen dan tidak dapat dikembalikan.",
+    "toc": "Daftar Isi",
+    "sidebarNotes": "Catatan Materi",
+    "noNotes": "Belum ada catatan.",
+    "noteHint": "Arahkan kursor ke paragraf materi untuk menambah catatan.",
+    "noteModeOn": "Mode Catatan: ON",
+    "noteModeOff": "Mode Catatan: OFF"
+  },
+  "schedule": {
+    "title": "Jadwal Kuliah",
+    "subtitle": "Kelola jadwal mata kuliah mingguan Anda",
+    "viewDaily": "Tab Harian",
+    "viewAll": "Tampilkan Semua",
+    "addSchedule": "Tambah Jadwal Baru",
+    "emptyState": {
+      "title": "Tidak Ada Jadwal",
+      "desc": "Tidak ada mata kuliah yang dijadwalkan pada hari {day}."
+    },
+    "duration": {
+      "hours": "{hours} jam",
+      "minutes": "{minutes} mnt",
+      "hoursMinutes": "{hours} jam {minutes} mnt",
+      "hourAndMinute": "{h} jam {m} mnt",
+      "hour": "{h} jam",
+      "minute": "{m} mnt"
+    },
+    "until": "sampai {endTime}",
+    "actions": {
+      "customize": "Warna & Ikon",
+      "customizeTitle": "Kustomisasi Mata Kuliah",
+      "edit": "Edit jadwal",
+      "delete": "Hapus jadwal"
+    },
+    "modal": {
+      "addTitle": "Tambah Jadwal Baru",
+      "editTitle": "Edit Jadwal",
+      "subject": "Mata Kuliah *",
+      "lecturer": "Dosen (Opsional)",
+      "room": "Ruangan (Opsional)",
+      "day": "Hari *",
+      "startTime": "Jam Mulai *",
+      "endTime": "Jam Selesai *",
+      "saving": "Menyimpan...",
+      "save": "Simpan",
+      "cancel": "Batal"
+    },
+    "deleteDialog": {
+      "title": "Hapus Jadwal",
+      "desc": "Jadwal \"{subject}\" akan dihapus permanen dari daftar jadwal Anda.",
+      "confirmLabel": "Hapus Jadwal"
+    },
+    "errorSave": "Terjadi kesalahan saat menyimpan jadwal.",
+    "errorDelete": "Terjadi kesalahan saat menghapus jadwal.",
+    "days": {
+      "monday": "Senin",
+      "tuesday": "Selasa",
+      "wednesday": "Rabu",
+      "thursday": "Kamis",
+      "friday": "Jumat",
+      "saturday": "Sabtu",
+      "sunday": "Minggu",
+      "Senin": "Senin",
+      "Selasa": "Selasa",
+      "Rabu": "Rabu",
+      "Kamis": "Kamis",
+      "Jumat": "Jumat",
+      "Sabtu": "Sabtu",
+      "Minggu": "Minggu"
+    },
+    "addNew": "Tambah Jadwal Baru",
+    "tabDaily": "Tab Harian",
+    "tabAll": "Tampilkan Semua",
+    "form": {
+      "course": "Mata Kuliah *",
+      "lecturer": "Dosen (Opsional)",
+      "room": "Ruangan (Opsional)",
+      "day": "Hari *",
+      "startTime": "Jam Mulai *",
+      "endTime": "Jam Selesai *"
+    },
+    "emptyTitle": "Tidak Ada Jadwal",
+    "emptyDesc": "Tidak ada mata kuliah yang dijadwalkan pada hari {day}.",
+    "deleteTitle": "Hapus Jadwal",
+    "deleteDesc": "Jadwal \"{course}\" akan dihapus permanen.",
+    "deleteConfirm": "Hapus Jadwal"
+  },
+  "tasks": {
+    "title": "To-Do List Tugas",
+    "subtitle": "Kelola tugas kuliah dan atur prioritas belajarmu",
+    "sortBy": "Urutkan:",
+    "sortNewest": "Terbaru Ditambahkan",
+    "sortDeadline": "Tenggat Terdekat",
+    "sortPriority": "Prioritas Tertinggi",
+    "addTaskBtn": "Tambah Tugas Baru",
+    "emptyState": {
+      "title": "Belum ada tugas",
+      "desc": "Tambahkan tugas barumu pada form di atas."
+    },
+    "countdown": {
+      "done": "Selesai",
+      "today": "Hari ini",
+      "tomorrow": "Besok",
+      "daysLeft": "H-{days}",
+      "overdue": "Terlewat {days} hari"
+    },
+    "priority": {
+      "high": "Tinggi (High)",
+      "medium": "Sedang (Medium)",
+      "low": "Rendah (Low)",
+      "highLabel": "Tinggi",
+      "mediumLabel": "Sedang",
+      "lowLabel": "Rendah",
+      "High": "Tinggi",
+      "Medium": "Sedang",
+      "Low": "Rendah"
+    },
+    "modal": {
+      "addTitle": "Tambah Tugas Baru",
+      "editTitle": "Edit Tugas",
+      "taskTitle": "Judul Tugas *",
+      "titlePlaceholder": "Contoh: Makalah Analisis Algoritma",
+      "deadline": "Tenggat Waktu *",
+      "priority": "Prioritas",
+      "subject": "Mata Kuliah (Opsional)",
+      "subjectPlaceholder": "Ketik atau pilih mata kuliah...",
+      "cancel": "Batal",
+      "saving": "Menyimpan...",
+      "addBtn": "Tambahkan Tugas",
+      "saveBtn": "Simpan Perubahan"
+    },
+    "actions": {
+      "markDone": "Tandai {title} selesai",
+      "edit": "Edit tugas",
+      "delete": "Hapus tugas"
+    },
+    "deleteDialog": {
+      "title": "Hapus Tugas",
+      "desc": "Tugas \"{title}\" akan dihapus permanen dari daftar tugas Anda.",
+      "confirm": "Hapus Tugas"
+    },
+    "errors": {
+      "save": "Gagal menyimpan tugas",
+      "delete": "Gagal menghapus tugas"
+    },
+    "addNew": "Tambah Tugas Baru",
+    "sort": {
+      "label": "Urutkan:",
+      "newest": "Terbaru Ditambahkan",
+      "deadline": "Tenggat Terdekat",
+      "priority": "Prioritas Tertinggi"
+    },
+    "form": {
+      "title": "Judul Tugas *",
+      "deadline": "Tenggat Waktu *",
+      "priority": "Prioritas",
+      "course": "Mata Kuliah (Opsional)",
+      "titlePlaceholder": "Contoh: Makalah Analisis Algoritma",
+      "coursePlaceholder": "Ketik atau pilih mata kuliah..."
+    },
+    "deleteTitle": "Hapus Tugas",
+    "deleteDesc": "Tugas \"{title}\" akan dihapus permanen.",
+    "deleteConfirm": "Hapus Tugas"
+  },
+  "settings": {
+    "title": "Pengaturan Akun",
+    "subtitle": "Kelola informasi akun dan preferensi Anda",
+    "profile": {
+      "title": "Profil",
+      "email": "Email",
+      "emailDisabled": "Email tidak dapat diubah",
+      "name": "Nama Tampilan",
+      "namePlaceholder": "Masukkan nama Anda",
+      "nameSuccess": "Nama berhasil diperbarui!",
+      "nameError": "Gagal memperbarui nama. Silakan coba lagi.",
+      "emailLabel": "Email",
+      "emailTitle": "Email tidak dapat diubah",
+      "nameLabel": "Nama Tampilan",
+      "saving": "Menyimpan...",
+      "saveBtn": "Simpan Perubahan",
+      "success": "Nama berhasil diperbarui!",
+      "error": "Gagal memperbarui nama. Silakan coba lagi."
+    },
+    "language": {
+      "title": "Bahasa / Language",
+      "id": "ID — Bahasa Indonesia",
+      "en": "EN — English",
+      "label": "Pilih Bahasa",
+      "desc": "Pilih bahasa yang akan digunakan di aplikasi."
+    },
+    "dangerZone": {
+      "title": "Zona Berbahaya",
+      "desc": "Tindakan di area ini dapat mengakibatkan hilangnya data secara permanen. Harap berhati-hati.",
+      "deleteTitle": "Hapus Akun",
+      "deleteDesc": "Menghapus akun Anda dan seluruh data terkait secara permanen.",
+      "deleteBtn": "Hapus Akun"
+    },
+    "logout": {
+      "title": "Keluar",
+      "desc": "Akhiri sesi Anda saat ini.",
+      "button": "Keluar dari Polaris",
+      "btn": "Keluar dari Polaris"
+    },
+    "modal": {
+      "title": "Konfirmasi Penghapusan",
+      "desc1": "Apakah Anda yakin ingin menghapus akun ini secara permanen?",
+      "desc2": "Semua data Anda (materi, catatan, jadwal, dan tugas) akan dihapus dan tidak dapat dipulihkan kembali.",
+      "label": "Ketikkan {email} untuk mengonfirmasi:",
+      "cancel": "Batal",
+      "deleting": "Menghapus...",
+      "confirmBtn": "Ya, Hapus Permanen",
+      "error": "Gagal menghapus akun. Silakan coba lagi."
+    },
+    "deleteAccount": {
+      "title": "Hapus Akun",
+      "desc": "Menghapus akun Anda dan seluruh data terkait secara permanen.",
+      "button": "Hapus Akun",
+      "modalTitle": "Konfirmasi Penghapusan",
+      "modalDesc1": "Apakah Anda yakin ingin menghapus akun ini secara permanen?",
+      "modalDesc2": "Semua data Anda (materi, catatan, jadwal, dan tugas) akan dihapus dan tidak dapat dipulihkan kembali.",
+      "confirmLabel": "Ketikkan {email} untuk mengonfirmasi:",
+      "confirmButton": "Ya, Hapus Permanen",
+      "error": "Gagal menghapus akun. Silakan coba lagi."
+    }
+  },
+  "landing": {
+    "hero": {
+      "badge": "Catatan Kuliah Digital",
+      "title": "Belajar Lebih Terstruktur dengan <br />",
+      "desc": "Pusat navigasi untuk mengorganisir seluruh rangkuman materi dari berbagai semester agar mudah dicari dan dipelajari kembali. Dilengkapi dengan manajemen tugas dan jadwal kuliah.",
+      "startBtn": "Mulai Sekarang",
+      "featuresBtn": "Jelajahi Fitur"
+    },
+    "features": {
+      "eyebrow": "Fitur Utama",
+      "title": "Tiga langkah, satu tujuan.",
+      "desc": "Dari menulis catatan pertama sampai menemukannya lagi tepat sebelum ujian dimulai.",
+      "groups": {
+        "g1": {
+          "label": "Menulis & Merangkum",
+          "desc": "Langkah pertama: menuliskan materi jadi catatan yang enak dibaca ulang."
+        },
+        "g2": {
+          "label": "Mengatur Ritme",
+          "desc": "Menjaga langkah tetap teratur — dari tenggat tugas sampai jam belajar sendiri."
+        },
+        "g3": {
+          "label": "Menemukan Kembali",
+          "desc": "Pencarian instan: semua yang pernah dicatat, mudah ditemukan lagi."
+        }
+      },
+      "items": {
+        "f1": {
+          "title": "Rangkuman Terpusat",
+          "desc": "Simpan semua materi perkuliahan berdasarkan semester dan mata kuliah dengan rapi."
+        },
+        "f2": {
+          "title": "Markdown, HTML, Sandbox & LaTeX",
+          "desc": "Tulis materi dengan Markdown atau HTML. Tersedia fitur Sandbox untuk eksekusi JavaScript interaktif dan dukungan rumus matematika dengan LaTeX."
+        },
+        "f3": {
+          "title": "Manajemen Tugas",
+          "desc": "Lacak setiap tugas kuliah berdasarkan prioritas dan tenggat waktu agar tidak ada yang terlewat."
+        },
+        "f4": {
+          "title": "Jadwal Interaktif",
+          "desc": "Atur jadwal kuliah per hari dengan antarmuka tabel interaktif dan warna-warni yang dapat dikustomisasi."
+        },
+        "f5": {
+          "title": "Pencarian Instan ⌘K",
+          "desc": "Temukan materi, jadwal, atau tugas dari mana saja di dalam aplikasi dengan cepat."
+        },
+        "f6": {
+          "title": "Timer Pomodoro",
+          "desc": "Tingkatkan fokus belajar Anda dengan pengatur waktu Pomodoro yang terintegrasi di navigasi."
+        },
+        "f7": {
+          "title": "Catatan Margin",
+          "desc": "Tambahkan catatan pribadi di setiap paragraf materi dan sesuaikan ukuran teks saat membaca."
+        },
+        "f8": {
+          "title": "Pelacakan Progres",
+          "desc": "Pantau sejauh mana Anda belajar dengan indikator progres visual di setiap mata kuliah."
+        },
+        "f9": {
+          "title": "Sinkronisasi Cloud",
+          "desc": "Data Anda tersimpan dengan aman di database. Login dari perangkat manapun dengan sinkronisasi otomatis."
+        },
+        "f10": {
+          "title": "Mode Gelap",
+          "desc": "Nyaman belajar di malam hari dengan peralihan instan ke tema gelap yang elegan."
+        }
+      }
+    },
+    "footer": {
+      "desc": "Learning Hub modern untuk mahasiswa.",
+      "about": "Tentang Kami",
+      "copyright": "© {year} Polaris. All rights reserved."
+    }
+  },
+  "materi": {
+    "titleFallback": "Materi",
+    "navAria": "Navigasi Materi",
+    "prevLabel": "Materi Sebelumnya",
+    "nextLabel": "Materi Selanjutnya",
+    "prevMateri": "Sebelumnya",
+    "nextMateri": "Selanjutnya",
+    "studied": "Sudah dipelajari",
+    "markStudied": "Tandai sudah dipelajari"
+  },
+  "search": {
+    "ariaLabel": "Cari materi",
+    "placeholder": "Cari materi, tag, mata kuliah...",
+    "close": "Tutup pencarian",
+    "empty": "Tidak ada hasil",
+    "emptyHint": "Coba kata kunci yang lebih pendek atau nama mata kuliah.",
+    "recent": "Materi terbaru dan sering dibuka",
+    "resultCount": "{count} hasil cepat",
+    "viewAll": "Lihat semua hasil",
+    "title": "Cari Materi",
+    "placeholderFull": "Cari judul materi, tag, atau nama mata kuliah...",
+    "resultsFound": "{count} hasil ditemukan",
+    "forQuery": " untuk \"{query}\"",
+    "searchPrompt": "Ketik kata kunci untuk mencari di seluruh {count} materi",
+    "noResultsTitle": "Tidak ada hasil",
+    "noResultsHint": "Coba gunakan kata kunci yang berbeda atau lebih umum"
+  },
+  "actions": {
+    "edit": "Edit",
+    "delete": "Hapus",
+    "customizeTitle": "Kustomisasi",
+    "chooseColor": "Pilih Warna",
+    "chooseIcon": "Pilih Ikon",
+    "editCourseTitle": "Edit Mata Kuliah",
+    "editCourseLabel": "Edit Course",
+    "editCourseDesc": "Masukkan nama mata kuliah baru:",
+    "editCoursePlaceholder": "Cth: Kalkulus Dasar",
+    "editCourseSave": "Simpan Perubahan",
+    "errorEditCourse": "Gagal mengubah nama mata kuliah. Coba lagi.",
+    "deleteCourseTitle": "Hapus Mata Kuliah?",
+    "deleteCourseDesc": "Mata kuliah \"<b>{name}</b>\" dan seluruh {count} materinya akan dihapus permanen.",
+    "deleteMateriTitle": "Hapus Materi?",
+    "deleteMateriDesc": "Materi \"<b>{name}</b>\" akan dihapus permanen dan tidak dapat dikembalikan.",
+    "confirmPlaceholder": "Ketik {name} untuk menghapus",
+    "errorDeleteCourse": "Gagal menghapus mata kuliah",
+    "errorDeleteMateri": "Gagal menghapus materi",
+    "successDelete": "Berhasil dihapus"
+  },
+  "about": {
+    "title": "Tentang Polaris",
+    "subtitle": "Learning Hub modern untuk merangkum materi dan mengelola jadwal kuliah.",
+    "sections": {
+      "docsTitle": "Dokumentasi Proyek",
+      "docsText": "Polaris berawal dari kebutuhan akan platform belajar yang bersih, modern, dan terpusat. Aplikasi ini dibangun menggunakan Next.js, React, serta sistem database SQLite. Tujuannya adalah mempermudah mahasiswa dalam menyimpan rangkuman perkuliahan dan memonitor tugas maupun jadwal sehari-hari.",
+      "bugTitle": "Laporkan Bug / Issues",
+      "bugText": "Menemukan bug, halaman yang eror, atau punya saran fitur baru? Anda dapat langsung membukanya di bagian Issues pada repositori GitHub kami. Semua masukan Anda sangat berarti untuk pengembangan Polaris ke depannya!",
+      "changelogTitle": "Changelog (Riwayat Pembaruan)"
+    },
+    "buttons": {
+      "github": "Lihat di GitHub",
+      "issue": "Laporkan Issue"
+    },
+    "changelog": {
+      "v1_0_0": {
+        "version": "v1.0.0",
+        "date": "Juli 2026",
+        "items": [
+          "Rilis awal Polaris.",
+          "Editor materi dengan mode visual (Tiptap), HTML mentah (Monaco), dan preview.",
+          "Manajemen tugas dengan prioritas dan sistem jadwal kuliah.",
+          "Pencarian global, pelacakan progres, catatan inline, dan dark mode."
+        ]
+      }
+    }
+  },
+  "docs": {
+    "title": "Panduan AI Assistant",
+    "subtitle": "Panduan dan aturan (style guide) AI dalam men-generate rangkuman materi di Polaris agar sesuai dengan standar format yang sudah ditentukan.",
+    "instruction": "Salin seluruh teks prompt di bawah ini dan berikan kepada AI (ChatGPT, Claude, Gemini, dll.) sebelum meminta AI untuk merangkum materi. Ini memastikan AI memahami konteks struktur Markdown dan format LaTeX yang digunakan Polaris.",
+    "copyPrompt": "Salin Prompt",
+    "copied": "Tersalin!",
+    "notFound": "File ai-style-guide.md tidak ditemukan."
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Pertanyaan umum.",
+    "items": [
+      {
+        "question": "Apakah Polaris sepenuhnya gratis digunakan?",
+        "answer": "Ya, Polaris adalah proyek open-source dan Anda dapat menggunakannya secara gratis. Anda bebas mengatur materi, jadwal, dan tugas tanpa batasan fitur."
+      },
+      {
+        "question": "Apakah data catatan dan jadwal saya aman?",
+        "answer": "Sangat aman. Polaris menggunakan arsitektur multi-tenant, yang berarti data Anda terisolasi secara ketat dan hanya dapat diakses melalui akun Anda sendiri (via Google atau GitHub)."
+      },
+      {
+        "question": "Apakah saya bisa menggunakan Polaris di perangkat mobile?",
+        "answer": "Tentu! Polaris dibangun menggunakan Next.js dan TailwindCSS dengan desain responsif, sehingga tetap nyaman diakses melalui smartphone maupun tablet."
+      },
+      {
+        "question": "Bagaimana cara kerja fitur Sinkronisasi Cloud?",
+        "answer": "Semua progres belajar, materi, dan tugas Anda langsung disimpan ke database (SQLite via Turso) seketika itu juga. Anda dapat berpindah dari laptop ke HP dan melanjutkan bacaan tanpa kehilangan progres."
+      },
+      {
+        "question": "Apakah saya bisa menambahkan rumus Matematika (LaTeX)?",
+        "answer": "Ya. Editor materi Polaris mendukung syntax Markdown standar serta penulisan rumus matematika menggunakan format KaTeX/LaTeX, sangat cocok untuk mahasiswa teknik maupun sains."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Halaman Tidak Ditemukan",
+    "subtitle": "Maaf, halaman yang kamu cari tidak ada. Mungkin semester atau mata kuliah yang kamu tuju belum tersedia.",
+    "backHome": "Kembali ke Dashboard"
+  },
+  "login": {
+    "title": "Selamat Datang di Polaris",
+    "desc": "Masuk dengan akun Anda untuk mengakses <em>dashboard</em>.",
+    "googleBtn": "Lanjutkan dengan Google",
+    "githubBtn": "Lanjutkan dengan GitHub"
+  },
+  "progress": {
+    "empty": "Kosong",
+    "done": "Selesai",
+    "active": "Sedang berjalan",
+    "idle": "Belum mulai",
+    "label": "Progress",
+    "text": "{done}/{total} materi ({percentage}%)"
+  },
+  "editor": {
+    "titleAdd": "Buat Materi Baru",
+    "titleEdit": "Edit Materi",
+    "uploadBtn": "Upload HTML / Markdown",
+    "loadingEditor": "Memuat Editor...",
+    "loadingCodeEditor": "Memuat Code Editor...",
+    "titleLabel": "Judul Materi",
+    "titlePlaceholder": "Cth: Limit dan Turunan",
+    "courseLabel": "Mata Kuliah",
+    "coursePlaceholder": "Contoh: Kalkulus, Algoritma, dll.",
+    "courseDisabled": "Mata Kuliah (Tidak bisa diubah)",
+    "semesterLabel": "Semester",
+    "semesterDisabled": "Semester (Tidak bisa diubah)",
+    "semesterFormat": "Semester {n}",
+    "tagsLabel": "Tags (opsional)",
+    "tagsPlaceholder": "Cth: UTS, Penting",
+    "contentLabel": "Isi Materi",
+    "tabVisual": "Visual Editor",
+    "tabRaw": "Raw HTML / Markdown",
+    "tabPreview": "Preview",
+    "visualWarning": "<strong>Peringatan:</strong> Mode Visual dapat merusak sintaks Markdown, struktur HTML kustom, atau KaTeX. Gunakan Mode Raw jika Anda mengunggah file HTML atau Markdown.",
+    "rawMarkdownToggle": "Render sebagai Markdown (Matikan jika ini murni kode HTML/KaTeX agar tidak rusak)",
+    "saveErrorAdd": "Gagal menyimpan materi",
+    "saveErrorEdit": "Gagal mengupdate materi",
+    "saveBtn": "Simpan Materi",
+    "saveChangesBtn": "Simpan Perubahan",
+    "saving": "Menyimpan...",
+    "confirmUncheckTitle": "Nonaktifkan Mode Aplikasi Interaktif?",
+    "confirmUncheckMessage": "Konten ini terdeteksi sebagai aplikasi HTML interaktif. Jika mode Iframe dimatikan, tampilan bisa memanjang dan merusak gaya halaman. Sistem akan tetap membungkus konten secara otomatis agar aman. Apakah Anda yakin ingin melanjutkan?",
+    "cancel": "Batal",
+    "proceed": "Ya, Lanjutkan",
+    "fullAppToggle": "Render sebagai Aplikasi Interaktif Penuh (Iframe)",
+    "invalidSemester": "Harus berupa angka antara 1-100"
+  },
+  "components": {
+    "customSelect": {
+      "placeholder": "Pilih opsi...",
+      "createNew": "Tekan Enter untuk menambah \"{value}\"",
+      "noOptions": "Tidak ada pilihan"
+    }
+  },
+  "error": {
+    "globalTitle": "Aplikasi Mengalami Kendala Kritis",
+    "globalDesc": "Silakan muat ulang halaman ini.",
+    "globalReload": "Muat Ulang"
+  }
+}

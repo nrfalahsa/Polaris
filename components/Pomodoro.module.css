@@ -1,0 +1,185 @@
+.pomodoroContainer {
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  z-index: 360;
+}
+
+.pomodoroToggle {
+  background: var(--bg-search);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-full);
+  height: 40px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: all var(--transition-bounce);
+}
+
+.pomodoroToggle:hover,
+.activeToggle {
+  background: var(--bg-search-hover);
+  border-color: var(--border-hover);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--shadow-sm);
+}
+
+.activeTimer {
+  color: var(--primary);
+}
+
+.pomodoroWidget {
+  position: absolute;
+  top: calc(100% + 24px); /* Pushed further down */
+  right: 0;
+  z-index: 380;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  width: 280px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 12px;
+  animation: slideUp 0.3s ease-out forwards;
+}
+
+@media (max-width: 1120px) {
+  .pomodoroWidget {
+    position: fixed;
+    top: 76px;
+    right: var(--space-md);
+    left: var(--space-md);
+    width: auto;
+    max-width: 320px;
+    margin-left: auto;
+    z-index: 420;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.closeButton {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.closeButton:hover {
+  background: var(--surface-hover);
+  color: var(--text-primary);
+}
+
+.modeSelector {
+  display: flex;
+  background: var(--background);
+  border-radius: 8px;
+  padding: 4px;
+  gap: 4px;
+}
+
+.modeButton {
+  flex: 1;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.modeButton.active {
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.timerDisplay {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.controlButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.playButton {
+  background: var(--primary);
+  color: white;
+}
+
+.playButton:hover {
+  background: var(--primary-hover);
+  transform: scale(1.05);
+}
+
+.resetButton {
+  background: var(--background);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.resetButton:hover {
+  background: var(--surface-hover);
+  color: var(--text-primary);
+}

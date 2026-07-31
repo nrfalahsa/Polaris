@@ -1,0 +1,29 @@
+/* ─── Status Badge ────────────────────────────────────────────────────────── */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-family: var(--font-body);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.idle {
+  background: var(--badge-idle-bg);
+  color: var(--badge-idle-text);
+}
+
+.active {
+  background: var(--badge-active-bg);
+  color: var(--badge-active-text);
+}
+
+.done {
+  background: var(--badge-done-bg);
+  color: var(--badge-done-text);
+}

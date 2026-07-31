@@ -1,0 +1,306 @@
+/* ─── Learning Hub: "Catatan Malam" Design System ─────────────────────────── */
+/* Inspired by late-night study sessions — blue ink, yellow highlighter        */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ─── Design Tokens ───────────────────────────────────────────────────────── */
+
+:root {
+  /* Palette: Catatan Malam */
+  --bg-page: #F6F5F1;
+  --text-primary: #1B2340;
+  --text-muted: #5B6178;
+  --surface-card: #FFFFFF;
+  --border: #D9DCE3;
+  --accent-highlight: #F4D35E;
+  --accent-link: #2E4374;
+  --progress-track: #EFEDE6;
+  --grid-color: rgba(217, 220, 227, 0.4);
+
+  /* Badge variants */
+  --badge-idle-bg: #E8E6DE;
+  --badge-idle-text: #5B6178;
+  --badge-active-bg: #F4D35E;
+  --badge-active-text: #5C4A0E;
+  --badge-done-bg: #1B2340;
+  --badge-done-text: #F6F5F1;
+
+  /* Semantic status colors */
+  --danger: #DC2626;
+  --danger-hover: #B91C1C;
+  --danger-bg: rgba(220, 38, 38, 0.08);
+  --warning: #E67E22;
+  --warning-bg: rgba(230, 126, 34, 0.08);
+  --success: #059669;
+  --success-bg: rgba(5, 150, 105, 0.08);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+
+  /* Borders */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-bounce: 400ms cubic-bezier(0.2, 1.2, 0.3, 1);
+
+  /* Translucent & Component Backgrounds */
+  --bg-translucent-card: rgba(255, 255, 255, 0.6);
+  --bg-translucent-hover: rgba(255, 255, 255, 0.85);
+  --bg-translucent-empty: rgba(255, 255, 255, 0.4);
+  --bg-tag: rgba(255, 255, 255, 0.5);
+  --bg-tag-hover: rgba(255, 255, 255, 0.8);
+  --bg-nav: rgba(255, 255, 255, 0.7);
+  --bg-search: rgba(255, 255, 255, 0.5);
+  --bg-search-hover: rgba(255, 255, 255, 0.9);
+  
+  --bg-icon-default: rgba(46, 67, 116, 0.06);
+  --text-icon-default: #2E4374;
+  --bg-icon-kalkulus: rgba(46, 67, 116, 0.08);
+  --text-icon-kalkulus: #2E4374;
+  --bg-icon-algoritma: rgba(46, 125, 50, 0.08);
+  --text-icon-algoritma: #2E7D32;
+  --bg-icon-fisika: rgba(230, 81, 0, 0.08);
+  --text-icon-fisika: #E65100;
+  --bg-icon-statistik: rgba(123, 31, 162, 0.08);
+  --text-icon-statistik: #7B1FA2;
+  
+  --bg-recent-icon: var(--accent-highlight);
+  --text-recent-icon: var(--badge-active-text);
+
+  /* Component Aliases */
+  --primary: var(--accent-link);
+  --primary-hover: #1B2340;
+  --primary-rgb: 46, 67, 116;
+  --surface: var(--surface-card);
+  --surface-hover: #F0F2F5;
+  --background: var(--bg-page);
+  --text-secondary: var(--text-muted);
+  --border-hover: #B0B5C1;
+  --border-subtle: rgba(217, 220, 227, 0.6);
+  --shadow-md: rgba(27, 35, 64, 0.12);
+  --font-inter: var(--font-body);
+}
+
+[data-theme="dark"] {
+  /* Palette: Catatan Malam (Dark) */
+  --bg-page: #12141c;
+  --text-primary: #E8E6DE;
+  --text-muted: #8E95AD;
+  --surface-card: #1B2032;
+  --border: #2A3047;
+  --accent-highlight: #F4D35E;
+  --accent-link: #88A4E6;
+  --progress-track: #2A3047;
+  --grid-color: rgba(42, 48, 71, 0.4);
+
+  /* Badge variants */
+  --badge-idle-bg: #1B2032;
+  --badge-idle-text: #8E95AD;
+  --badge-active-bg: rgba(244, 211, 94, 0.2);
+  --badge-active-text: #F4D35E;
+  --badge-done-bg: #E8E6DE;
+  --badge-done-text: #1B2032;
+
+  /* Semantic status colors */
+  --danger: #EF4444;
+  --danger-hover: #F87171;
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  --warning: #F0A860;
+  --warning-bg: rgba(240, 168, 96, 0.15);
+  --success: #4ADE80;
+  --success-bg: rgba(74, 222, 128, 0.15);
+
+  /* Translucent & Component Backgrounds (Dark) */
+  --bg-translucent-card: rgba(27, 32, 50, 0.6);
+  --bg-translucent-hover: rgba(27, 32, 50, 0.85);
+  --bg-translucent-empty: rgba(27, 32, 50, 0.4);
+  --bg-tag: rgba(27, 32, 50, 0.5);
+  --bg-tag-hover: rgba(27, 32, 50, 0.8);
+  --bg-nav: rgba(27, 32, 50, 0.7);
+  --bg-search: rgba(27, 32, 50, 0.5);
+  --bg-search-hover: rgba(27, 32, 50, 0.9);
+
+  --bg-icon-default: rgba(136, 164, 230, 0.1);
+  --text-icon-default: var(--accent-link);
+  --bg-icon-kalkulus: rgba(136, 164, 230, 0.15);
+  --text-icon-kalkulus: #A0B9ED;
+  --bg-icon-algoritma: rgba(129, 199, 132, 0.15);
+  --text-icon-algoritma: #A5D6A7;
+  --bg-icon-fisika: rgba(255, 183, 77, 0.15);
+  --text-icon-fisika: #FFCC80;
+  --bg-icon-statistik: rgba(186, 104, 200, 0.15);
+  --text-icon-statistik: #CE93D8;
+
+  --bg-recent-icon: rgba(244, 211, 94, 0.2);
+  --text-recent-icon: var(--accent-highlight);
+
+  /* Component Aliases */
+  --primary: var(--accent-link);
+  --primary-hover: #A0B9ED;
+  --primary-rgb: 136, 164, 230;
+  --surface: var(--surface-card);
+  --surface-hover: #2A3047;
+  --background: var(--bg-page);
+  --text-secondary: var(--text-muted);
+  --border-hover: #3A415C;
+  --border-subtle: rgba(42, 48, 71, 0.7);
+  --shadow-md: rgba(0, 0, 0, 0.35);
+  --font-inter: var(--font-body);
+}
+
+/* ─── Reset & Base ────────────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px; 
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  background-image: 
+    radial-gradient(circle at 80% -20%, rgba(244, 211, 94, 0.08), transparent 40%),
+    radial-gradient(circle at 20% 120%, rgba(46, 67, 116, 0.05), transparent 40%);
+  background-size: 100% 100%, 100% 100%;
+  background-attachment: fixed;
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: clip;
+  /* Firefox scrollbar */
+  scrollbar-color: rgba(217, 220, 227, 0.8) var(--bg-page);
+  scrollbar-width: thin;
+}
+
+a {
+  color: var(--accent-link);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+/* ─── Utility Classes ─────────────────────────────────────────────────────── */
+
+.container {
+  width: 100%;
+  max-width: 1440px; 
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--space-md);
+  }
+
+  body {
+    background-attachment: scroll;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ─── Selection Color ─────────────────────────────────────────────────────── */
+
+::selection {
+  background-color: var(--accent-highlight);
+  color: var(--text-primary);
+}
+
+/* ─── Animations ──────────────────────────────────────────────────────────── */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s cubic-bezier(0.2, 0, 0, 1) forwards;
+  opacity: 0;
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ─── Custom Scrollbar ────────────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(217, 220, 227, 0.8);
+  border-radius: var(--radius-full);
+  border: 2px solid var(--bg-page);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

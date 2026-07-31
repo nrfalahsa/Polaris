@@ -1,0 +1,243 @@
+/* ─── Matkul Page ─────────────────────────────────────────────────────────── */
+
+.page {
+  padding: var(--space-lg) 0 var(--space-3xl);
+}
+
+.header {
+  margin-bottom: var(--space-2xl);
+}
+
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-xs);
+  letter-spacing: -0.02em;
+  flex: 1;
+  min-width: 0;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+.progressArea {
+  margin-top: var(--space-md);
+  max-width: 440px;
+}
+
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.filterTag {
+  padding: 6px 16px;
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-full);
+  background: var(--bg-tag);
+  backdrop-filter: blur(8px);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-family: var(--font-body);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  user-select: none;
+}
+
+.filterTag:hover {
+  border-color: rgba(46, 67, 116, 0.3);
+  color: var(--text-primary);
+  background: var(--bg-tag-hover);
+}
+
+.filterTagActive {
+  background: var(--text-primary);
+  border-color: var(--text-primary);
+  color: #FFFFFF;
+}
+
+.filterTagActive:hover {
+  background: rgba(27, 35, 64, 0.9);
+  border-color: rgba(27, 35, 64, 0.9);
+  color: #FFFFFF;
+}
+
+.materiList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.materiItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  background: var(--bg-translucent-card);
+  backdrop-filter: blur(12px);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-lg);
+  text-decoration: none;
+  color: inherit;
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.materiItem::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 2px 12px rgba(27, 35, 64, 0.02);
+  opacity: 1;
+  transition: opacity var(--transition-base);
+  z-index: -1;
+}
+
+.materiItem:hover {
+  border-color: rgba(46, 67, 116, 0.15);
+  transform: translateX(4px);
+  background: var(--bg-translucent-hover);
+}
+
+.materiItem:hover::after {
+  opacity: 0;
+  box-shadow: 0 4px 16px rgba(27, 35, 64, 0.05);
+}
+
+.materiNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: var(--bg-icon-default);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text-icon-default);
+  flex-shrink: 0;
+}
+
+.materiInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.materiTitle {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.materiMeta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.materiDate {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.materiTags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 2px 10px;
+  background: var(--badge-idle-bg);
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.materiArrow {
+  color: var(--border);
+  transition: color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.materiItem:hover .materiArrow {
+  color: var(--accent-link);
+}
+
+.emptyState {
+  text-align: center;
+  padding: var(--space-3xl) var(--space-lg);
+  color: var(--text-muted);
+  background: var(--bg-translucent-empty);
+  border: 0.5px dashed var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.emptyIcon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--space-md);
+  opacity: 0.3;
+}
+
+.emptyTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+  font-weight: 500;
+}
+
+.emptyText {
+  font-size: 1rem;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.75rem;
+  }
+
+  .materiItem {
+    padding: var(--space-md);
+  }
+}
+
+@media (max-width: 640px) {
+  .titleRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+}
+
+

@@ -1,0 +1,449 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   materi-base.css — Base styles for all HTML materi files
+   All selectors are scoped under .materi-render-wrapper .materi-content
+   to prevent style leakage into the dashboard UI.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─── Typography ──────────────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content {
+  font-family: 'Source Sans 3', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #1B2340;
+  line-height: 1.8;
+  font-size: 1em;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+}
+
+.materi-render-wrapper .materi-content h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #1B2340;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #F4D35E;
+  line-height: 1.3;
+}
+
+.materi-render-wrapper .materi-content h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: #1B2340;
+  margin-top: 2.25rem;
+  margin-bottom: 1rem;
+  padding-left: 0.875rem;
+  border-left: 3px solid #F4D35E;
+  line-height: 1.3;
+}
+
+.materi-render-wrapper .materi-content h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #2E4374;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.materi-render-wrapper .materi-content h4,
+.materi-render-wrapper .materi-content h5,
+.materi-render-wrapper .materi-content h6 {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 600;
+  color: #1B2340;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.materi-render-wrapper .materi-content p {
+  margin-bottom: 1.25rem;
+}
+
+.materi-render-wrapper .materi-content strong {
+  font-weight: 600;
+  color: #1B2340;
+}
+
+.materi-render-wrapper .materi-content em {
+  font-style: italic;
+}
+
+.materi-render-wrapper .materi-content a {
+  color: #2E4374;
+  text-decoration: underline;
+  text-decoration-color: rgba(46, 67, 116, 0.3);
+  text-underline-offset: 2px;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.materi-render-wrapper .materi-content a:hover {
+  text-decoration-color: #2E4374;
+}
+
+/* ─── Lists ───────────────────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content ul,
+.materi-render-wrapper .materi-content ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.materi-render-wrapper .materi-content li {
+  margin-bottom: 0.35rem;
+}
+
+.materi-render-wrapper .materi-content ul li::marker {
+  color: #2E4374;
+}
+
+.materi-render-wrapper .materi-content ol li::marker {
+  color: #2E4374;
+  font-weight: 600;
+}
+
+/* ─── Content Boxes ───────────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content .definisi {
+  background: #EEF1F8;
+  border-left: 4px solid #2E4374;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+}
+
+.materi-render-wrapper .materi-content .definisi h3 {
+  color: #2E4374;
+  margin-top: 0;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.materi-render-wrapper .materi-content .contoh {
+  background: #FFF9E6;
+  border-left: 4px solid #F4D35E;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+}
+
+.materi-render-wrapper .materi-content .contoh h3 {
+  color: #5C4A0E;
+  margin-top: 0;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.materi-render-wrapper .materi-content .catatan {
+  background: #FEF3E2;
+  border-left: 4px solid #E6A817;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+}
+
+.materi-render-wrapper .materi-content .catatan h3 {
+  color: #8B6914;
+  margin-top: 0;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.materi-render-wrapper .materi-content .rumus {
+  background: #F6F5F1;
+  border: 1px solid #D9DCE3;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin: 1.25rem 0;
+  text-align: center;
+}
+
+.materi-render-wrapper .materi-content .rumus h3 {
+  color: #1B2340;
+  margin-top: 0;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: left;
+}
+
+/* ─── Tables ──────────────────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 0.925rem;
+}
+
+.materi-render-wrapper .materi-content thead {
+  background: #1B2340;
+  color: #F6F5F1;
+}
+
+.materi-render-wrapper .materi-content th {
+  padding: 0.625rem 0.875rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.materi-render-wrapper .materi-content td {
+  padding: 0.625rem 0.875rem;
+  border-bottom: 0.5px solid #D9DCE3;
+}
+
+.materi-render-wrapper .materi-content tbody tr:hover {
+  background: #F6F5F1;
+}
+
+/* ─── Code ────────────────────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content code {
+  background: #EFEDE6;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-size: 0.875em;
+  font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+  color: #2E4374;
+}
+
+.materi-render-wrapper .materi-content pre {
+  background: #1B2340;
+  color: #F6F5F1;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1.25rem 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: pre;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.materi-render-wrapper .materi-content pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+}
+
+/* ─── Blockquote ──────────────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content blockquote {
+  border-left: 3px solid #D9DCE3;
+  padding: 0.5rem 1rem;
+  margin: 1rem 0;
+  color: #5B6178;
+  font-style: italic;
+}
+
+/* ─── Horizontal Rule ─────────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content hr {
+  border: none;
+  border-top: 1px solid #D9DCE3;
+  margin: 2rem 0;
+}
+
+/* ─── Images ──────────────────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.materi-render-wrapper .materi-content figure {
+  margin: 1.25rem 0;
+  text-align: center;
+}
+
+.materi-render-wrapper .materi-content figcaption {
+  font-size: 0.85rem;
+  color: #5B6178;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* ─── Details / Accordion ─────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content details {
+  background: #FFFFFF;
+  border: 0.5px solid #D9DCE3;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+}
+
+.materi-render-wrapper .materi-content summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #2E4374;
+  padding: 0.25rem 0;
+  user-select: none;
+}
+
+.materi-render-wrapper .materi-content summary:hover {
+  color: #1B2340;
+}
+
+.materi-render-wrapper .materi-content details[open] summary {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 0.5px solid #D9DCE3;
+}
+
+/* ─── Mark / Highlight ────────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content mark {
+  background: #F4D35E;
+  color: #1B2340;
+  padding: 0.1em 0.3em;
+  border-radius: 2px;
+}
+
+/* ─── MathJax overrides ───────────────────────────────────────────────────── */
+
+.materi-render-wrapper .materi-content .MathJax {
+  font-size: 1em !important;
+}
+
+/* ─── Responsive ──────────────────────────────────────────────────────────── */
+
+@media (max-width: 640px) {
+  .materi-render-wrapper .materi-content {
+    font-size: 0.9em;
+  }
+
+  .materi-render-wrapper .materi-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .materi-render-wrapper .materi-content h2 {
+    font-size: 1.2rem;
+  }
+
+  .materi-render-wrapper .materi-content table {
+    font-size: 0.85rem;
+  }
+
+  .materi-render-wrapper .materi-content th,
+  .materi-render-wrapper .materi-content td {
+    padding: 0.5rem;
+  }
+}
+
+/* ─── Dark Mode Overrides ─────────────────────────────────────────────────── */
+
+[data-theme="dark"] .materi-render-wrapper .materi-content {
+  color: var(--text-primary);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content h1,
+[data-theme="dark"] .materi-render-wrapper .materi-content h2,
+[data-theme="dark"] .materi-render-wrapper .materi-content h4,
+[data-theme="dark"] .materi-render-wrapper .materi-content h5,
+[data-theme="dark"] .materi-render-wrapper .materi-content h6,
+[data-theme="dark"] .materi-render-wrapper .materi-content strong {
+  color: var(--text-primary);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content h3 {
+  color: var(--accent-link);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content a {
+  color: var(--accent-link);
+  text-decoration-color: rgba(136, 164, 230, 0.3);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content a:hover {
+  text-decoration-color: var(--accent-link);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content ul li::marker,
+[data-theme="dark"] .materi-render-wrapper .materi-content ol li::marker {
+  color: var(--accent-link);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content blockquote {
+  color: var(--text-muted);
+  border-left-color: var(--border);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content hr {
+  border-top-color: var(--border);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content figcaption {
+  color: var(--text-muted);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content summary {
+  color: var(--accent-link);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content summary:hover {
+  color: var(--text-primary);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content details {
+  background: var(--surface-card);
+  border-color: var(--border);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content details[open] summary {
+  border-bottom-color: var(--border);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content code {
+  background: var(--progress-track);
+  color: var(--accent-highlight);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content pre {
+  background: #0D111A;
+  color: var(--text-primary);
+}
+
+/* Boxes */
+[data-theme="dark"] .materi-render-wrapper .materi-content .definisi {
+  background: rgba(136, 164, 230, 0.1);
+  border-left-color: var(--accent-link);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content .definisi h3 {
+  color: var(--accent-link);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content .contoh {
+  background: rgba(244, 211, 94, 0.1);
+  border-left-color: var(--accent-highlight);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content .contoh h3 {
+  color: var(--accent-highlight);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content .catatan {
+  background: rgba(230, 168, 23, 0.1);
+  border-left-color: #E6A817;
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content .catatan h3 {
+  color: #F4D35E;
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content .rumus {
+  background: var(--surface-card);
+  border-color: var(--border);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content .rumus h3 {
+  color: var(--text-primary);
+}
+
+/* Tables */
+[data-theme="dark"] .materi-render-wrapper .materi-content thead {
+  background: var(--progress-track);
+  color: var(--text-primary);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content td {
+  border-bottom-color: var(--border);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content tbody tr:hover {
+  background: var(--surface-card);
+}
+[data-theme="dark"] .materi-render-wrapper .materi-content mark {
+  background: rgba(244, 211, 94, 0.3);
+  color: var(--text-primary);
+}
